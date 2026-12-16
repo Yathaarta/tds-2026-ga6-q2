@@ -31,4 +31,4 @@ This repository contains the extracted daily revenue report for TDS GA6 Question
 
 ## Privacy
 
-No authentication URLs, sign-in links, `quizSign` tokens, cookies, or student email addresses are stored or published in this repository.
+No authentication URLs, sign-in links, signed query tokens, session credentials, or student email addresses are stored or published in this repository.

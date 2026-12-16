@@ -2,7 +2,7 @@
 
 ## Agent Workflow
 1. Poll the GA6 assessment page using an authenticated Playwright persistent browser profile until Q2 ("The chart without a CSV") opens and displays the "Open your chart" link.
-2. Open the chart page in the authenticated session and save the rendered HTML document locally as `chart_page.html` (never commit the authenticated URL, `quizSign` token, cookies, or student email).
+2. Open the chart page in the authenticated session and save the rendered HTML document locally as `chart_page.html` (never commit the authenticated URL, signed query tokens, session credentials, or student email).
 3. Parse `chart_page.html` to extract:
    - The `Assignment ID` shown inside `Assignment ID: <code>...</code>`.
    - The embedded `const {type,points} = {...};` JSON payload inside the `<script type="module">` block, where each point contains `label` (`D01`–`D12`), `bucket`, and a base64-encoded 96x33 grayscale PNG (`data:image/png;base64,...`) displaying the exact whole-dollar figure in a 3x3-scaled 5x7 bitmap font.
